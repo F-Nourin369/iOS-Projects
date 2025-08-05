@@ -27,13 +27,18 @@ struct ContentView: View {
             Spacer()
             Button(action:{checkAnswer(answer:0)}
                    ,label:{Image("cat")
+                    .resizable()
+                    .aspectRatio(contentMode: .fit)
                     .frame(maxWidth: .infinity)
                     .frame(height:50)
                     .background(Color.purple)
                     .clipShape(RoundedRectangle(cornerRadius: 6))
+                    .shadow(radius: 2)
             })
             Button(action:{checkAnswer(answer:1)}
                    ,label:{Image("dog")
+                    .resizable()
+                    .aspectRatio(contentMode: .fit)
                     .frame(maxWidth: .infinity)
                     .frame(height:50)
                     .background(Color.purple)
@@ -41,6 +46,8 @@ struct ContentView: View {
             })
             Button(action:{checkAnswer(answer:2)}
                    ,label:{Image("fox")
+                    .resizable()
+                    .aspectRatio(contentMode: .fit)
                     .frame(maxWidth: .infinity)
                     .frame(height:50)
                     .background(Color.purple)
